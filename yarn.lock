@@ -6984,10 +6984,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"deepmerge@npm:@fastify/deepmerge@^3.2.4":
-  version: 3.2.4
-  resolution: "@fastify/deepmerge@npm:3.2.4"
-  checksum: 10/726c63274bb54c4a40300969d2c392eddc086e7ea78e7b5cca7f5d49481f817523dca822aaacbc14db6d0849a6ddcc7a6f4a28988c7719ecc76aad734d9c1c87
+"deepmerge@npm:@fastify/deepmerge@^4.0.0":
+  version: 4.0.0
+  resolution: "@fastify/deepmerge@npm:4.0.0"
+  checksum: 10/2b95e8e7e81c2db231b8bf8876e93abc8f52af1872743711a06254741d44f75a260830298ad65dab6c525e8301ce4a8143eb146c338429053f2bf4d948c433ae
   languageName: node
   linkType: hard
 
