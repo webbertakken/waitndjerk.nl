@@ -102,6 +102,7 @@
     "serve-handler@npm:^6.1.7": "patch:serve-handler@npm%3A6.1.7#~/.yarn/patches/serve-handler-npm-6.1.7-b26917d24b.patch",
     "tar@npm:^7.5.7": "npm:^8.0.5",
     "css-what": "^8.1.0",
-    "parse5@npm:^7.0.0": "^8.1.1"
+    "parse5@npm:^7.0.0": "^8.1.1",
+    "domutils": "patch:domutils@npm%3A4.1.2#~/.yarn/patches/domutils-npm-4.1.2-b1323785d6.patch"
   }
 }
