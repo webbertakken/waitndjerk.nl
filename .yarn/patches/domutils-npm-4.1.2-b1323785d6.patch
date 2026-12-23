@@ -1,0 +1,12 @@
+diff --git a/dist/index.js b/dist/index.js
+index 6ad123e0a01223041414bdc70c94fc6e0815e1c2..3a13e54d941c66fa2224345655a2cda5845837ba 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -5,4 +5,6 @@ export * from "./manipulation.js";
+ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
++// css-select 4/5 and cheerio 1.0 still read these from domutils, which 4.0 dropped.
++export { hasChildren, isCDATA, isComment, isDocument, isTag, isText } from "domhandler";
+ //# sourceMappingURL=index.js.map
+\ No newline at end of file
