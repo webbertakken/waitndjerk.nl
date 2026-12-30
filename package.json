@@ -104,6 +104,7 @@
     "tar@npm:^7.5.7": "npm:^8.0.5",
     "css-what": "^8.1.0",
     "parse5@npm:^7.0.0": "^8.1.1",
-    "domutils": "patch:domutils@npm%3A4.1.2#~/.yarn/patches/domutils-npm-4.1.2-b1323785d6.patch"
+    "domutils": "patch:domutils@npm%3A4.1.2#~/.yarn/patches/domutils-npm-4.1.2-b1323785d6.patch",
+    "@docusaurus/bundler@npm:3.10.2": "patch:@docusaurus/bundler@npm%3A3.10.2#~/.yarn/patches/@docusaurus-bundler-npm-3.10.2-d2b301ce7c.patch"
   }
 }
