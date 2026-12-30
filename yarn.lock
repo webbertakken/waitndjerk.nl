@@ -2261,6 +2261,43 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@docusaurus/bundler@patch:@docusaurus/bundler@npm%3A3.10.2#~/.yarn/patches/@docusaurus-bundler-npm-3.10.2-d2b301ce7c.patch":
+  version: 3.10.2
+  resolution: "@docusaurus/bundler@patch:@docusaurus/bundler@npm%3A3.10.2#~/.yarn/patches/@docusaurus-bundler-npm-3.10.2-d2b301ce7c.patch::version=3.10.2&hash=9dfab3"
+  dependencies:
+    "@babel/core": "npm:^7.25.9"
+    "@docusaurus/babel": "npm:3.10.2"
+    "@docusaurus/cssnano-preset": "npm:3.10.2"
+    "@docusaurus/logger": "npm:3.10.2"
+    "@docusaurus/types": "npm:3.10.2"
+    "@docusaurus/utils": "npm:3.10.2"
+    babel-loader: "npm:^9.2.1"
+    clean-css: "npm:^5.3.3"
+    copy-webpack-plugin: "npm:^11.0.0"
+    css-loader: "npm:^6.11.0"
+    css-minimizer-webpack-plugin: "npm:^5.0.1"
+    cssnano: "npm:^6.1.2"
+    file-loader: "npm:^6.2.0"
+    html-minifier-terser: "npm:^7.2.0"
+    mini-css-extract-plugin: "npm:^2.9.2"
+    null-loader: "npm:^4.0.1"
+    postcss: "npm:^8.5.4"
+    postcss-loader: "npm:^7.3.4"
+    postcss-preset-env: "npm:^10.2.1"
+    terser-webpack-plugin: "npm:^5.3.9"
+    tslib: "npm:^2.6.0"
+    url-loader: "npm:^4.1.1"
+    webpack: "npm:^5.95.0"
+    webpackbar: "npm:^7.0.0"
+  peerDependencies:
+    "@docusaurus/faster": "*"
+  peerDependenciesMeta:
+    "@docusaurus/faster":
+      optional: true
+  checksum: 10/8e7c408df7efdc1783b497c438dd96d2f4362258325eda8698c62bc7967e5dd737d040d1ce5545576382c2631c588fc700f040da458be7de8548f18c37eaef4d
+  languageName: node
+  linkType: hard
+
 "@docusaurus/core@npm:3.10.2":
   version: 3.10.2
   resolution: "@docusaurus/core@npm:3.10.2"
@@ -14807,6 +14844,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "waitndjerk-nl@workspace:."
   dependencies:
+    "@docusaurus/bundler": "npm:3.10.2"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/module-type-aliases": "npm:3.10.2"
     "@docusaurus/plugin-ideal-image": "npm:3.10.2"
