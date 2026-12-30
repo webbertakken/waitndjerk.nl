@@ -43,6 +43,7 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@docusaurus/bundler": "3.10.2",
     "@docusaurus/module-type-aliases": "3.10.2",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",

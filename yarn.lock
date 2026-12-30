@@ -14807,6 +14807,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "waitndjerk-nl@workspace:."
   dependencies:
+    "@docusaurus/bundler": "npm:3.10.2"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/module-type-aliases": "npm:3.10.2"
     "@docusaurus/plugin-ideal-image": "npm:3.10.2"
